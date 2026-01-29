@@ -1,0 +1,13 @@
+# Environment variables
+.env
+
+# Virtual environment
+myenv/
+venv/
+__pycache__/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
